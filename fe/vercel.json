@@ -1,9 +1,15 @@
 {
   "version": 2,
   "builds": [
-    { "src": "fe/package.json", "use": "@vercel/static-build" }
+    {
+      "src": "fe/package.json",
+      "use": "@vercel/static-build"
+    }
   ],
   "routes": [
-    { "src": "/(.*)", "dest": "/fe/$1" }
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
   ]
 }
